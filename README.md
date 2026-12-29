@@ -1,5 +1,6 @@
 > ## 🚀 New: Microsoft Fabric Forward Deployed Engineer (FDE) Training
 > Hands-on Microsoft Fabric course — Lakehouse, Delta Lake, Pipelines, Notebooks, Power BI, Warehouse, Real-Time Intelligence, CI/CD. **First 15 lessons free** at [DataHexa](https://datahexa.com/course/microsoft-fabric/) · Course material: [rritec/Microsoft-Fabric](https://github.com/rritec/Microsoft-Fabric) · Free Hands-On Workshop every Saturday 9:00–10:00 AM EST / 7:30–8:30 PM IST from Jan 2, 2027 — [register free](https://forms.gle/TK6xKtEGJqa4q6bz8)
+> 🎥 **Power BI video training** — full recorded course on DataHexa (178 lessons, $149): https://datahexa.com/course/power-bi/ (Power Query, DAX, modeling, visualization, Power BI Service, RLS, deployment pipelines).
 
 # Power BI
 This Repository has **Power BI** Training Materials developed by **Myla Ram Reddy**.
